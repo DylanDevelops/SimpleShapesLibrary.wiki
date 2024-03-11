@@ -1,0 +1,1 @@
+© 2024 Dylan Ravel — [All rights reserved](https://www.dylanravel.com/privacy-policy).
