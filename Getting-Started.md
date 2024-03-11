@@ -1,1 +1,1 @@
-Get started with the Simple Shapes Library here.
+[ GETTING STARTED IS COMING SOON ]
